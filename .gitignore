@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual envirronment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local databases and user data
+*.db
+audit_log.jsonl
+
+# Encryption files
+ai_key.enc
+master.key
+
+# Logs
+*.log
