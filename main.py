@@ -1,5 +1,5 @@
 """
-QueryEasy (v2.01): plain English -> MySQL, all statement types, with safety.
+QueryEasy (3.0): plain English -> MySQL, all statement types, with safety.
 
 Install: pip install streamlit mysql-connector-python openai sqlglot python-dotenv pandas cryptography
 Setup files:  python queryeasy_full.py setup   (writes setup_mysql.sql and .env.example)
