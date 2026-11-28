@@ -255,6 +255,29 @@ Potential areas for future improvement include:
 **GitHub:** [hassaan-ds00](https://github.com/hassaan-ds00)
 
 ---
+Initial Admin Setup
+
+QueryEasy 3.0 uses an Admin Setup Token to authorize the creation of the first administrator account.
+
+Step 1: Generate a secure token
+
+Open your terminal and run:
+
+python -c "import secrets; print(secrets.token_urlsafe(32))"
+
+Step 2: Add the token to ".env"
+
+Copy the generated token into your local ".env" file:
+
+QE_SETUP_TOKEN=your_generated_token
+
+Step 3: Keep it private
+
+- Never share your setup token.
+- Never upload your ".env" file to GitHub.
+- Use a different token for each installation.
+- Do not use the example placeholder as your real token.
+-----
 
 ## 11. Disclaimer
 
