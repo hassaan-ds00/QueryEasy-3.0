@@ -1,0 +1,1 @@
+"""QueryEasy application package (config, database, AI, validator, executor, auth, branding)."""

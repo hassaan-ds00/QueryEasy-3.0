@@ -1,22 +1,22 @@
-# Environment variables and secrets
+# Secrets and local data - never commit these
 .env
-.env.*
-!.env.example
-
-# Python virtual envirronment
-.venv/
-
-# Python temporary files
-__pycache__/
-*.pyc
-
-# Local databases and user data
-*.db
+master.key
+ai_key.enc
+ai_key.enc.tmp
+users.db
 audit_log.jsonl
 
-# Encryption files
-ai_key.enc
-master.key
+# Backups
+backups/*
+!backups/.gitkeep
 
-# Logs
-*.log
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+.env.*

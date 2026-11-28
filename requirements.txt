@@ -5,4 +5,3 @@ sqlglot
 python-dotenv
 pandas
 cryptography
-Pillow
